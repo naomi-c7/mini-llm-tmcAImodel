@@ -126,9 +126,10 @@ def generate_response(prompt: str, history: str = "") -> str:
     
     # Keep blank lines and code blocks, but stop if generation drifts into
     # another training entry.
-    next_topic_pos = reply.find("\nTopic:")
-    if next_topic_pos != -1:
-        reply = reply[:next_topic_pos].strip()
+    stop_markers = ["\nTopic:", "\nQuestion:"]
+    cut_positions = [reply.find(m) for m in stop_markers if reply.find(m) != -1]
+    if cut_positions:
+        reply = reply[:min(cut_positions)].strip()
 
     # Limit very long output without destroying normal code formatting.
     if len(reply) > 1200:

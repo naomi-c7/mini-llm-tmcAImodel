@@ -11,9 +11,9 @@ device = "cuda" if torch.cuda.is_available() else "cpu"
 # CPU-optimized settings.
 # Good default for AMD Ryzen 3 PRO 2200G with 32GB RAM.
 if device == "cpu":
-    batch_size = 16  # Lower to 8 if training becomes too slow
+    batch_size = 12  # Lower to 8 if training becomes too slow
     block_size = 128  # Context length used during training
-    max_iters = 5000  # More iterations help the small model learn better
+    max_iters = 6000  # More iterations help the small model learn better
     eval_interval = 500  
     learning_rate = 3e-4
     eval_iters = 10  # Reasonable evaluation
