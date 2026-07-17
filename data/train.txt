@@ -7,70 +7,31 @@ Answer: To build well-trained, competent and employable professionals who will m
 Question: wat is tmc mision
 Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
 
-Question: Ano ang misyon ng TMC?
-Answer: Ang misyon ng TMC ay bumuo ng mahuhusay, may kakayahan, at maasahang mga propesyunal na makakatugon sa pangangailangan ng lokal at internasyonal na trabaho.
-
-Question: unsa ang mission sa TMC?
-Answer: Ang misyon sa TMC mao ang paghimo og maayo nga pagbansay, may katakos, ug ma-empleyo nga mga propesyonal nga makatubag sa panginahanglan sa lokal ug internasyonal nga trabaho.
-
 Question: What is TMC's vision?
 Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 
-Question: ano ang vision ng tmc
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-
-Question: unsa ang bisyon sa TMC?
-Answer: Usa ka modelo nga institusyon nga may hingpit nga naugmad nga akademiko, teknikal-bokasyonal nga edukasyon ug kahanas sa mamumuo nga may positibo nga pamatasan sa trabaho nga gigikanan sa mga kabililhan sa pagpangulo ug propesyonalismo.
-
 Question: What is TMC's goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: ano ang goal ng tmc
 Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: What is TMC's philosophy?
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 
-Question: ano ang philosophy ng tmc
-Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-
 Question: What is TMC's slogan?
 Answer: TMC is committed to public educational services second to none.
-
-Question: ano ang slogan ng tmc
-Answer: TMC is committed to public educational services second to none.
-
-Question: unsa ang slogan sa TMC?
-Answer: Ang TMC nagpasalig sa serbisyo edukasyonal sa publiko nga walay ikaduha.
 
 Question: whats tmc mission
 Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
 
-Question: pwede mo bang sabihin ang misyon ng tmc
-Answer: Ang misyon ng TMC ay bumuo ng mahuhusay, may kakayahan, at maasahang mga propesyunal na makakatugon sa pangangailangan ng lokal at internasyonal na trabaho.
-
 Question: what's the vision of tmc
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-
-Question: pwede mo bang sabihin ang vision ng tmc
 Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 
 Question: whats the goal of tmc
 Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
-Question: pwede mo bang sabihin ang goal ng tmc
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
 Question: whats the philosophy of tmc
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 
-Question: pwede mo bang sabihin ang philosophy ng tmc
-Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-
 Question: whats the slogan of tmc
-Answer: TMC is committed to public educational services second to none.
-
-Question: pwede mo bang sabihin ang slogan ng tmc
 Answer: TMC is committed to public educational services second to none.
 
 Question: Who am I?
