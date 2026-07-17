@@ -11,7 +11,7 @@ Question: What is TMC's vision?
 Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 
 Question: What is TMC's goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: What is TMC's philosophy?
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
@@ -26,7 +26,7 @@ Question: what's the vision of tmc
 Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 
 Question: whats the goal of tmc
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge,well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: whats the philosophy of tmc
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
@@ -116,16 +116,16 @@ Question: what year is it?
 Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
 
 Question: what is the tmc goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: what is tmc goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: what's tmc's goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge,well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: tell me tmc's goal
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge,well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: what is tmc's slogan?
 Answer: TMC is committed to public educational services second to none.
@@ -140,7 +140,7 @@ Question: tell me tmc's slogan
 Answer: TMC is committed to public educational services second to none.
 
 Question: okay, what is the goal of tmc?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and government.
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
 
 Question: okay, what is tmc's slogan?
 Answer: TMC is committed to public educational services second to none.
