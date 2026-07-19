@@ -1,146 +1,17 @@
-Question: What is TMC's mission?
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
+Mission: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
 
-Question: what is the mission of tmc
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
+Vision: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 
-Question: wat is tmc mision
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
+Goal: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation to help himself and others, and practical yet responsible and obedient to the laws of God and government.
 
-Question: What is TMC's vision?
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+Philosophy: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 
-Question: What is TMC's goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
+Slogan: TMC is committed to public educational services second to none.
 
-Question: What is TMC's philosophy?
-Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
+History: Trinidad Municipal College (TMC) is a public college located in Poblacion, Trinidad, Bohol, established to provide accessible higher education and technical-vocational training to the local community.
 
-Question: What is TMC's slogan?
-Answer: TMC is committed to public educational services second to none.
+Developer: Naomi C. Caño
 
-Question: whats tmc mission
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international work places.
+Instructor: Mark Emil C. Dacoylo
 
-Question: what's the vision of tmc
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-
-Question: whats the goal of tmc
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge,well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: whats the philosophy of tmc
-Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-
-Question: whats the slogan of tmc
-Answer: TMC is committed to public educational services second to none.
-
-Question: Who am I?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: sino ako?
-Answer: Hindi ko alam iyan, mga tanong lang tungkol sa misyon, bisyon, layunin, pilosopiya, at slogan ng TMC ang masasagot ko.
-
-Question: what is your name?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: what is the weather today?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: what is 1 plus 1?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: hello
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: can you help me with homework?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: Who am I?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: sino ako?
-Answer: Hindi ko alam iyan, mga tanong lang tungkol sa misyon, bisyon, layunin, pilosopiya, at slogan ng TMC ang masasagot ko.
-
-Question: what is your name?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: ano ang pangalan mo?
-Answer: Hindi ko alam iyan, mga tanong lang tungkol sa misyon, bisyon, layunin, pilosopiya, at slogan ng TMC ang masasagot ko.
-
-Question: what is the weather today?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: how are you?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: kumusta ka?
-Answer: Hindi ko alam iyan, mga tanong lang tungkol sa misyon, bisyon, layunin, pilosopiya, at slogan ng TMC ang masasagot ko.
-
-Question: what is 1 plus 1?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: can you help me with homework?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: what is your favorite food?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: ano ang paborito mong pagkain?
-Answer: Hindi ko alam iyan, mga tanong lang tungkol sa misyon, bisyon, layunin, pilosopiya, at slogan ng TMC ang masasagot ko.
-
-Question: what time is it?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: unsa imong ngalan?
-Answer: Wala ko kahibalo ana, mga pangutana lang bahin sa mission, vision, goal, philosophy, ug slogan sa TMC ang akong matubag.
-
-Question: kumusta?
-Answer: Hindi ko alam iyan, mga tanong lang tungkol sa misyon, bisyon, layunin, pilosopiya, at slogan ng TMC ang masasagot ko.
-
-Question: what is your favorite color?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: can you sing a song?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: what should i eat today?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: do you love me?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: unsay imong pangalan?
-Answer: Wala ko kahibalo ana, mga pangutana lang bahin sa mission, vision, goal, philosophy, ug slogan sa TMC ang akong matubag.
-
-Question: what year is it?
-Answer: I don't know, I can only answer questions about TMC's mission, vision, goal, philosophy, and slogan.
-
-Question: what is the tmc goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: what is tmc goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: what's tmc's goal?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge,well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: tell me tmc's goal
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge,well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: what is tmc's slogan?
-Answer: TMC is committed to public educational services second to none.
-
-Question: what is tmc slogan?
-Answer: TMC is committed to public educational services second to none.
-
-Question: whats tmc's slogan?
-Answer: TMC is committed to public educational services second to none.
-
-Question: tell me tmc's slogan
-Answer: TMC is committed to public educational services second to none.
-
-Question: okay, what is the goal of tmc?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, well-trained in a certain vocation not only to help himself but to help others, and practical yet responsible and obedient to the laws of God and to the laws of the government.
-
-Question: okay, what is tmc's slogan?
-Answer: TMC is committed to public educational services second to none.
+tmc: Stands for Trinidad Municipal College

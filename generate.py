@@ -5,7 +5,6 @@ device = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {device}")
 
 checkpoint = torch.load("checkpoints/mini_llm.pt", map_location=device)
-
 stoi = checkpoint["stoi"]
 itos = checkpoint["itos"]
 vocab_size = checkpoint["vocab_size"]
@@ -25,26 +24,34 @@ model = MiniGPT(
     n_layer=config["n_layer"],
     dropout=config["dropout"],
 ).to(device)
-
 model.load_state_dict(checkpoint["model_state_dict"])
 model.eval()
 
-prompt = input("Enter prompt: ").strip()
+print("Type a label like 'Mission:', 'Vision:', 'Goal:', 'Philosophy:', or 'Slogan:'")
+print("Type /exit to quit.\n")
 
-if prompt:
-    encoded = encode(prompt)
-    if not encoded:
-        print("Prompt has no known characters from training data.")
-        raise SystemExit
-    context = torch.tensor([encoded], dtype=torch.long, device=device)
-else:
-    context = torch.zeros((1, 1), dtype=torch.long, device=device)
+while True:
+    prompt = input("Enter prompt: ").strip()
 
-generated = model.generate(
-    context,
-    max_new_tokens=300,
-    temperature=0.9
-)[0].tolist()
+    if prompt == "/exit":
+        print("Goodbye.")
+        break
 
-print("\n=== GENERATED TEXT ===\n")
-print(decode(generated))
+    if prompt:
+        encoded = encode(prompt)
+        if not encoded:
+            print("Prompt has no known characters from training data.\n")
+            continue
+        context = torch.tensor([encoded], dtype=torch.long, device=device)
+    else:
+        context = torch.zeros((1, 1), dtype=torch.long, device=device)
+
+    generated = model.generate(
+        context,
+        max_new_tokens=300,
+        temperature=0.3
+    )[0].tolist()
+
+    print("\n=== GENERATED TEXT ===\n")
+    print(decode(generated))
+    print()
